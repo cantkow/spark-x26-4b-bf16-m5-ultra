@@ -79,7 +79,7 @@ out (the same prompt on an 8-bit conversion of the weights recalled 8).
 
 ## Measured
 
-Through [recipe-harness](https://github.com/BobClawblaw/recipe-harness) (target `spark-x26-4b-m5`, the qwen Spark
+Through [recipe-harness](https://recipes.c21r.com) (target `spark-x26-4b-m5`, the qwen Spark
 recipe's ruler at suite commit 277c842a1481), greedy, 256-token replies; the raw results are in `evidence/`.
 
 | streams | prose | code | structured | list | first token |
